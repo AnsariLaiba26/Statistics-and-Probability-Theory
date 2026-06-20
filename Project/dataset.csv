@@ -1,0 +1,251 @@
+CustomerID,Amount_Spent_Rs,Items_Ordered,Premium_Member,Payment_Method
+CUST_001,16500,6,No,Credit Card
+CUST_002,15800,3,Yes,Digital Wallet
+CUST_003,300,2,Yes,Credit Card
+CUST_004,7284.54,2,No,Cash on Delivery
+CUST_005,4648.77,1,Yes,Credit Card
+CUST_006,4648.79,4,No,Cash on Delivery
+CUST_007,7368.82,3,No,Cash on Delivery
+CUST_008,6151.15,5,Yes,Digital Wallet
+CUST_009,4295.79,6,Yes,Digital Wallet
+CUST_010,5813.84,2,Yes,Credit Card
+CUST_011,4304.87,1,Yes,Digital Wallet
+CUST_012,4301.41,6,No,Cash on Delivery
+CUST_013,5362.94,6,Yes,Cash on Delivery
+CUST_014,2130.08,2,No,Digital Wallet
+CUST_015,2412.62,1,Yes,Digital Wallet
+CUST_016,4156.57,3,No,Credit Card
+CUST_017,3480.75,3,Yes,Digital Wallet
+CUST_018,5471.37,3,No,Cash on Delivery
+CUST_019,3637.96,7,Yes,Digital Wallet
+CUST_020,2881.54,7,No,Credit Card
+CUST_021,7198.47,6,Yes,Digital Wallet
+CUST_022,4661.34,6,No,Credit Card
+CUST_023,5101.29,1,No,Digital Wallet
+CUST_024,2862.88,3,No,Credit Card
+CUST_025,4183.43,6,No,Digital Wallet
+CUST_026,5166.38,6,Yes,Credit Card
+CUST_027,3273.51,2,No,Cash on Delivery
+CUST_028,5563.55,5,Yes,Digital Wallet
+CUST_029,4099.04,4,No,Digital Wallet
+CUST_030,4562.46,3,No,Digital Wallet
+CUST_031,4097.44,3,Yes,Credit Card
+CUST_032,7778.42,3,Yes,Credit Card
+CUST_033,4979.75,7,No,Credit Card
+CUST_034,3413.43,5,No,Digital Wallet
+CUST_035,6233.82,2,Yes,Digital Wallet
+CUST_036,3168.73,2,No,Credit Card
+CUST_037,5313.3,2,Yes,Digital Wallet
+CUST_038,2060.49,6,Yes,Cash on Delivery
+CUST_039,3007.72,4,Yes,Digital Wallet
+CUST_040,5295.29,2,No,Credit Card
+CUST_041,6107.7,4,Yes,Digital Wallet
+CUST_042,5257.05,7,No,Digital Wallet
+CUST_043,4826.53,3,No,Credit Card
+CUST_044,4548.34,6,No,Credit Card
+CUST_045,2782.22,3,No,Cash on Delivery
+CUST_046,3920.23,2,Yes,Digital Wallet
+CUST_047,4309.04,8,Yes,Digital Wallet
+CUST_048,6585.68,9,Yes,Credit Card
+CUST_049,5515.43,1,No,Credit Card
+CUST_050,2355.44,4,No,Digital Wallet
+CUST_051,5486.13,7,No,Digital Wallet
+CUST_052,4422.38,2,Yes,Digital Wallet
+CUST_053,3984.62,10,No,Cash on Delivery
+CUST_054,5917.51,4,Yes,Digital Wallet
+CUST_055,6546.5,4,No,Digital Wallet
+CUST_056,6396.92,7,No,Digital Wallet
+CUST_057,3741.17,3,Yes,Digital Wallet
+CUST_058,4536.18,1,No,Digital Wallet
+CUST_059,5496.9,5,Yes,Credit Card
+CUST_060,6463.32,1,Yes,Digital Wallet
+CUST_061,4281.24,4,No,Cash on Delivery
+CUST_062,4721.51,6,No,Digital Wallet
+CUST_063,3340.5,6,No,Credit Card
+CUST_064,3205.69,5,Yes,Cash on Delivery
+CUST_065,6218.79,2,No,Credit Card
+CUST_066,7034.36,2,Yes,Credit Card
+CUST_067,4891.98,2,Yes,Digital Wallet
+CUST_068,6505.3,3,Yes,Digital Wallet
+CUST_069,5542.45,5,No,Credit Card
+CUST_070,4032.32,1,Yes,Cash on Delivery
+CUST_071,5542.09,2,Yes,Credit Card
+CUST_072,7307.05,2,No,Credit Card
+CUST_073,4946.26,3,No,Credit Card
+CUST_074,7346.97,4,Yes,Digital Wallet
+CUST_075,1070.38,3,No,Digital Wallet
+CUST_076,6232.85,4,Yes,Credit Card
+CUST_077,5130.57,4,No,Cash on Delivery
+CUST_078,4551.49,4,No,Digital Wallet
+CUST_079,5137.64,3,Yes,Credit Card
+CUST_080,2018.65,5,No,Digital Wallet
+CUST_081,4670.49,2,No,Credit Card
+CUST_082,5535.67,3,No,Digital Wallet
+CUST_083,7216.84,2,No,Digital Wallet
+CUST_084,4222.59,3,No,Credit Card
+CUST_085,3787.26,4,No,Digital Wallet
+CUST_086,4247.36,3,Yes,Credit Card
+CUST_087,6373.1,5,No,Credit Card
+CUST_088,5493.13,4,Yes,Cash on Delivery
+CUST_089,4205.36,5,No,Digital Wallet
+CUST_090,5769.9,2,Yes,Digital Wallet
+CUST_091,5145.62,2,No,Digital Wallet
+CUST_092,6452.97,3,Yes,Cash on Delivery
+CUST_093,3946.92,2,No,Cash on Delivery
+CUST_094,4508.51,3,No,Credit Card
+CUST_095,4411.84,6,No,Cash on Delivery
+CUST_096,2804.73,6,No,Credit Card
+CUST_097,5444.18,3,No,Credit Card
+CUST_098,5391.58,3,No,Digital Wallet
+CUST_099,5007.67,4,Yes,Credit Card
+CUST_100,4648.12,3,No,Digital Wallet
+CUST_101,2876.94,2,No,Cash on Delivery
+CUST_102,4369.03,3,Yes,Credit Card
+CUST_103,4485.93,6,Yes,Credit Card
+CUST_104,3796.58,6,No,Digital Wallet
+CUST_105,4758.07,4,No,Digital Wallet
+CUST_106,5606.08,5,No,Digital Wallet
+CUST_107,7829.28,2,Yes,Digital Wallet
+CUST_108,5261.87,4,Yes,Digital Wallet
+CUST_109,5386.33,5,No,Cash on Delivery
+CUST_110,4888.33,4,Yes,Credit Card
+CUST_111,2121.84,4,Yes,Digital Wallet
+CUST_112,4960.23,4,No,Digital Wallet
+CUST_113,5090.35,4,Yes,Digital Wallet
+CUST_114,8694.86,6,No,Credit Card
+CUST_115,4711.46,4,No,Credit Card
+CUST_116,5452.32,6,No,Cash on Delivery
+CUST_117,4947.93,3,No,Digital Wallet
+CUST_118,3246.98,3,No,Cash on Delivery
+CUST_119,6714.23,6,Yes,Cash on Delivery
+CUST_120,6127.9,4,No,Digital Wallet
+CUST_121,6186.55,4,No,Cash on Delivery
+CUST_122,3635.92,4,No,Digital Wallet
+CUST_123,7104.19,7,Yes,Cash on Delivery
+CUST_124,2897.22,7,No,Digital Wallet
+CUST_125,5880.29,4,No,Cash on Delivery
+CUST_126,8285.68,6,No,Cash on Delivery
+CUST_127,3514.2,3,No,Cash on Delivery
+CUST_128,4150.55,5,Yes,Credit Card
+CUST_129,5149.48,4,Yes,Digital Wallet
+CUST_130,4244.79,3,No,Digital Wallet
+CUST_131,2674,5,Yes,Digital Wallet
+CUST_132,5102.84,2,Yes,Digital Wallet
+CUST_133,3406.54,4,Yes,Credit Card
+CUST_134,5710.39,2,No,Digital Wallet
+CUST_135,3620.86,4,No,Cash on Delivery
+CUST_136,7324.9,4,No,Credit Card
+CUST_137,3825.12,2,Yes,Cash on Delivery
+CUST_138,4516.91,3,No,Digital Wallet
+CUST_139,6220.28,5,No,Cash on Delivery
+CUST_140,3153.7,3,No,Cash on Delivery
+CUST_141,5341.19,6,Yes,Digital Wallet
+CUST_142,6960.71,1,No,Credit Card
+CUST_143,2588.78,4,Yes,Credit Card
+CUST_144,5276.95,3,Yes,Digital Wallet
+CUST_145,5389.82,1,No,Credit Card
+CUST_146,6172.73,3,Yes,Digital Wallet
+CUST_147,3144.57,3,No,Digital Wallet
+CUST_148,3019.32,6,Yes,Digital Wallet
+CUST_149,5782.91,4,No,Digital Wallet
+CUST_150,5445.48,2,Yes,Digital Wallet
+CUST_151,5375.74,1,Yes,Digital Wallet
+CUST_152,5519.67,3,Yes,Cash on Delivery
+CUST_153,3979.96,5,Yes,Credit Card
+CUST_154,5348.38,4,No,Cash on Delivery
+CUST_155,5439.61,6,Yes,Digital Wallet
+CUST_156,3928.47,6,Yes,Digital Wallet
+CUST_157,7798.66,4,No,Credit Card
+CUST_158,5710.75,5,No,Digital Wallet
+CUST_159,3213.04,2,Yes,Digital Wallet
+CUST_160,5984.83,4,Yes,Credit Card
+CUST_161,3537.98,5,Yes,Digital Wallet
+CUST_162,6180.63,5,No,Credit Card
+CUST_163,6737.89,4,Yes,Credit Card
+CUST_164,3768.98,3,No,Digital Wallet
+CUST_165,6445.06,3,Yes,Digital Wallet
+CUST_166,5619.17,4,No,Credit Card
+CUST_167,6233.09,4,Yes,Digital Wallet
+CUST_168,7845.19,5,Yes,Digital Wallet
+CUST_169,4631.92,1,No,Cash on Delivery
+CUST_170,3869.4,3,Yes,Digital Wallet
+CUST_171,3665.73,5,No,Credit Card
+CUST_172,3776.28,3,Yes,Cash on Delivery
+CUST_173,4884.35,5,Yes,Digital Wallet
+CUST_174,5511.73,4,No,Digital Wallet
+CUST_175,5415.04,3,Yes,Digital Wallet
+CUST_176,6240.77,4,Yes,Digital Wallet
+CUST_177,5019.5,8,No,Digital Wallet
+CUST_178,7180.3,4,No,Credit Card
+CUST_179,4603.01,6,Yes,Digital Wallet
+CUST_180,9080.25,9,Yes,Credit Card
+CUST_181,5938.5,2,Yes,Cash on Delivery
+CUST_182,3714.26,3,Yes,Cash on Delivery
+CUST_183,3393.66,3,No,Credit Card
+CUST_184,5723.71,2,Yes,Digital Wallet
+CUST_185,4664.81,4,No,Credit Card
+CUST_186,6071,5,No,Credit Card
+CUST_187,5709.86,2,No,Digital Wallet
+CUST_188,4890.76,8,No,Digital Wallet
+CUST_189,3729.81,7,No,Cash on Delivery
+CUST_190,2727.73,3,No,Digital Wallet
+CUST_191,4330.23,3,Yes,Digital Wallet
+CUST_192,6284.6,2,No,Digital Wallet
+CUST_193,5321.14,1,No,Digital Wallet
+CUST_194,3131.39,5,No,Cash on Delivery
+CUST_195,5259.77,4,No,Credit Card
+CUST_196,5577.98,5,No,Credit Card
+CUST_197,3674.21,6,No,Digital Wallet
+CUST_198,5230.59,2,Yes,Digital Wallet
+CUST_199,5087.31,2,Yes,Digital Wallet
+CUST_200,3285.54,3,Yes,Digital Wallet
+CUST_201,5536.68,7,No,Digital Wallet
+CUST_202,5841.18,4,No,Credit Card
+CUST_203,6624.58,4,Yes,Digital Wallet
+CUST_204,6580.7,3,No,Credit Card
+CUST_205,2933.5,7,No,Digital Wallet
+CUST_206,3593.26,2,No,Digital Wallet
+CUST_207,5772.55,4,No,Digital Wallet
+CUST_208,5770.68,2,No,Cash on Delivery
+CUST_209,5772.57,3,No,Cash on Delivery
+CUST_210,10779.1,5,No,Cash on Delivery
+CUST_211,5856.34,6,No,Digital Wallet
+CUST_212,6703.35,9,Yes,Digital Wallet
+CUST_213,6431,3,Yes,Credit Card
+CUST_214,5977.09,3,Yes,Digital Wallet
+CUST_215,4527.1,5,Yes,Cash on Delivery
+CUST_216,6138.45,1,Yes,Digital Wallet
+CUST_217,3840.76,5,No,Digital Wallet
+CUST_218,4644.77,4,No,Digital Wallet
+CUST_219,4271.95,7,No,Digital Wallet
+CUST_220,5122.81,3,Yes,Credit Card
+CUST_221,8471.99,3,Yes,Digital Wallet
+CUST_222,2199.1,4,No,Digital Wallet
+CUST_223,6029.39,7,Yes,Digital Wallet
+CUST_224,2580.93,1,No,Digital Wallet
+CUST_225,4292.1,5,Yes,Credit Card
+CUST_226,6633.43,5,No,Cash on Delivery
+CUST_227,5096.42,4,No,Cash on Delivery
+CUST_228,3383.38,5,No,Credit Card
+CUST_229,3927.04,5,No,Digital Wallet
+CUST_230,6019.4,5,No,Credit Card
+CUST_231,3904.45,2,No,Digital Wallet
+CUST_232,5324.69,6,Yes,Digital Wallet
+CUST_233,5068.36,7,No,Cash on Delivery
+CUST_234,4022.6,1,No,Digital Wallet
+CUST_235,8215.92,5,Yes,Cash on Delivery
+CUST_236,5950.88,3,Yes,Digital Wallet
+CUST_237,1962.29,3,No,Credit Card
+CUST_238,5279.68,4,No,Credit Card
+CUST_239,4007.32,2,No,Cash on Delivery
+CUST_240,6278.65,2,No,Credit Card
+CUST_241,3811.22,6,Yes,Credit Card
+CUST_242,4827.9,1,No,Digital Wallet
+CUST_243,5757.48,3,No,Credit Card
+CUST_244,6298.63,4,Yes,Digital Wallet
+CUST_245,3199.56,3,No,Credit Card
+CUST_246,4498.25,3,No,Credit Card
+CUST_247,4287.58,2,No,Credit Card
+CUST_248,4020.01,2,Yes,Digital Wallet
+CUST_249,7648.18,4,No,Digital Wallet
+CUST_250,5607.47,2,Yes,Credit Card
